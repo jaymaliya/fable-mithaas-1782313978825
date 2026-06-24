@@ -299,16 +299,11 @@ export default function ProductView({ product }: { product: Product }) {
               >
                 Box size
               </span>
-              <div className="flex gap-2">
-                {SIZE_OPTIONS.map((size) => (
-                  <Swatch
-                    key={size}
-                    label={size}
-                    selected={selectedSize === size}
-                    onClick={() => setSelectedSize(size)}
-                  />
-                ))}
-              </div>
+              <Swatch
+                options={SIZE_OPTIONS}
+                value={selectedSize}
+                onChange={setSelectedSize}
+              />
             </div>
 
             {/* microbrand rule — committed BEFORE every CTA button */}
