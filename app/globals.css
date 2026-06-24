@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #1B0F06;
+  --surface: #2A1A09;
+  --ink: #F5E4C8;
+  --muted: #9A7B58;
+  --line: #3C2410;
+  --primary: #D95800;
+  --primary-ink: #1B0F06;
+  --primary-soft: rgba(217, 88, 0, 0.12);
+  --accent: #5C7A2B;
+  --accent-soft: rgba(92, 122, 43, 0.14);
+  /* RGB triplets — required for Tailwind opacity modifiers (bg-primary/50 etc.) */
+  --bg-rgb: 27 15 6;
+  --surface-rgb: 42 26 9;
+  --ink-rgb: 245 228 200;
+  --muted-rgb: 154 123 88;
+  --line-rgb: 60 36 16;
+  --primary-rgb: 217 88 0;
+  --primary-ink-rgb: 27 15 6;
+  --accent-rgb: 92 122 43;
+  /* Elevation + motion personality (rich tokens — shadows/easing ARE design system) */
+  --shadow-brand: 0 0 40px rgba(217, 88, 0, 0.35);
+  --shadow-brand-lg: 0 0 60px rgba(217, 88, 0, 0.45);
+  --ease-brand: cubic-bezier(0.32, 0.72, 0, 1);
+  --radius: 6px;
+  --space: 8px;
+  --motion: 350ms;
+}
+
+/* Screenshot mode (?screenshot=1): reveal scroll-triggered content for a faithful full-page capture.
+   Force OPACITY only (safe — never breaks layout) + pause looping animations + kill transitions.
+   Do NOT force transform:none — that collapses legit transforms (marquees, offset/positioned layouts)
+   and BREAKS the shot; the capturer scrolls so framer reveals settle to their final transform naturally. */
+html[data-screenshot] *, html[data-screenshot] *::before, html[data-screenshot] *::after {
+  opacity: 1 !important; animation-play-state: paused !important; transition: none !important;
+}
+/* keep the film grain subtle in capture mode (the rule above would otherwise force it to full opacity) */
+html[data-screenshot] body::after { opacity: 0.05 !important; }
+
+/* Functional floor only — never visual design (no forced columns, no !important grids) */
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html, body { overflow-x: clip; }
+img, video, svg { max-width: 100%; height: auto; }
+/* Systemic type-rendering polish — applies to EVERY site, locks no creative choice.
+   font-synthesis:none forbids faux-italic/faux-bold, so an <em> accent on a display face with no
+   true italic falls back to honest upright roman instead of a smeared synthetic oblique. */
+body { line-height: 1.5; font-optical-sizing: auto; font-synthesis: none; font-feature-settings: "kern", "liga", "calt"; text-rendering: optimizeLegibility; }
+/* Systemic film grain — flat color bands read atmospheric instead of generated. Neutral, locks no
+   creative choice, applies to every site with zero model effort (the missing "depth" the critique flagged). */
+body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 9999; opacity: 0.05; mix-blend-mode: overlay; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
+::selection { background: var(--primary); color: var(--primary-ink); }

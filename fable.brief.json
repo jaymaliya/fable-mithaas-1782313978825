@@ -1,0 +1,266 @@
+{
+  "whatISee": "Four photos of traditional Indian mithai: photo 1 is a silver thali of motichoor ladoos — deep saffron-orange spheres flecked with crushed pistachio, held by a woman wearing a gold Cartier bangle, on a jute surface with rose petals and a bowl of pistachios. Photo 2 is gulab jamun — elongated, amber-brown, dusted with desiccated coconut, stacked on a white wood tray with hanging pearl chandelier pendants in warm bokeh. Photo 3 is imarti — coiled, lacquer-orange spirals soaked in syrup, served in an ornate silver filigree thali on a mustard bandhani dupatta with marigold pompoms. Photo 4 is a glass display case of fusion mithai bars — almond caramel cream layers, tiramisu-style slices, orange and red jelly squares in a lit showcase. The mood is festive, intimate, handmade-daily; buyers are urban Indians gifting for Diwali, Eid, or weddings.",
+  "brandName": "Mithaas",
+  "directionName": "Walnut & Saffron Darbar",
+  "direction": "The site lives on a deep walnut-espresso ground — a warm dark that makes every saffron sphere and amber glaze glow like a lamp in a haveli. This is NOT a cool-dark site; the entire temperature family runs from toasted brown to burnished orange, with pistachio green as the one cool exhale borrowed directly from the garnish on every piece. Fraunces in its heaviest weight sets the headlines in warm cream — not italic, but with one or two words pulled into saffron-primary to build heat inside the type. The hero breaks as a full-viewport-width photo strip of the ladoo thali at the top (cropped tightly, no letterboxing), then the product name and tagline descend below it onto the dark ground in monumental size, so the sweets feel offered rather than advertised. Products appear immediately after in a horizontal single-row scroll on mobile / a 4-column grid on desktop, with no visual gutter — pieces edge to edge, like a real mithai counter. The proof is minimal and personal: a single oversized customer voice set large in Fraunces, not a wall, dropped early in the page before the FAQ. The site closes on a full-bleed viewport moment of the imarti photo — the bandhani mustard and silver filigree filling the entire screen with one line of type centered over it.",
+  "palette": {
+    "bg": "#1B0F06",
+    "surface": "#2A1A09",
+    "ink": "#F5E4C8",
+    "muted": "#9A7B58",
+    "line": "#3C2410",
+    "primary": "#D95800",
+    "primaryInk": "#1B0F06",
+    "accent": "#5C7A2B"
+  },
+  "darkOrLight": "dark",
+  "fonts": {
+    "display": "Fraunces",
+    "displayWeights": [
+      400
+    ],
+    "body": "Hanken Grotesk",
+    "bodyWeights": [
+      400,
+      500
+    ]
+  },
+  "typeScale": {
+    "heroClampMin": 52,
+    "heroClampMax": 120,
+    "h2": 36,
+    "body": 16,
+    "small": 13
+  },
+  "headlineTreatment": "color accent on 1-2 words — one noun per headline is set in primary saffron #D95800, the rest stay in warm cream ink, creating heat without changing weight or case",
+  "labelStyle": "none",
+  "spacingBase": 8,
+  "radius": "6px",
+  "motion": "editorial",
+  "shadowPersonality": "glow",
+  "gradient": null,
+  "inspirations": [
+    {
+      "name": "Bombay Shirt Company (product counter layout)",
+      "steal": "the edge-to-edge horizontal product counter with no cards — items sit directly on the surface as if laid out on a shop table"
+    },
+    {
+      "name": "Bon Appétit magazine's recipe feature pages",
+      "steal": "the full-bleed photo-top opener where the food fills the entire top band before a single word appears, making the product the first argument"
+    },
+    {
+      "name": "La Mercerie NYC (hospitality brand typography)",
+      "steal": "the single oversized customer quote centered in display type, given a full section's vertical breathing room — proof that feels like a memory, not a rating"
+    }
+  ],
+  "microbrand": "A thin 1px saffron horizontal rule, 32px wide, centered below every section heading and preceding every CTA button — like the line a halwai draws under the day's menu on the board outside his shop",
+  "layout": {
+    "navStyle": "The wordmark 'Mithaas' in Fraunces 800 sits dead center of the nav bar. Two navigation links ('Menu' and 'Gift Boxes') float to its left with 48px gap, and two more ('About' and 'Order Now') float symmetrically to its right. The cart affordance is a plain text label in Hanken Grotesk small-caps: 'bag (0)' — no icon, no pill — sitting flush right at the nav's edge. The nav sits on the walnut bg with no border below it; it dissolves into the hero photo above it, so the first thing the eye hits is the sweets, not the chrome. No announcement bar.",
+    "heroArchetype": "Photo-band top + monument type below: the ladoo thali photo (image 1) runs full viewport width at roughly 55vh, cropped tightly to the silver plate and the two hands — no sky, no negative space. Below this photo band, on the walnut ground, the word 'Mithaas' renders in Fraunces 800 at heroClampMax, cream-colored, full-width, centered. Beneath it in body size: the tagline, then a single CTA.",
+    "homeSections": [
+      {
+        "name": "Hero",
+        "composition": "Full-width photo strip (image 1) at 55vh above the fold; wordmark at monument scale below it on dark ground; tagline line in muted; one pill CTA in primary saffron",
+        "intent": "The product arrives before the brand does — the visitor tastes with their eyes before reading a single word"
+      },
+      {
+        "name": "The Counter",
+        "composition": "4-column grid on desktop, 1.2-column horizontal scroll on mobile. Each product sits directly on the surface color with no card border — just the product photo cropped square, name in Fraunces 400, price in Hanken Grotesk 500, and 'add to bag' text link. Edge-to-edge spacing, 0px gutter between photos, so it reads like a mithai shop counter.",
+        "intent": "Immediate purchase possibility; the density of choice feels generous and festive, like a real display case"
+      },
+      {
+        "name": "Made This Morning",
+        "composition": "Full-bleed image 2 (gulab jamun, portrait) fixed behind a text panel that slides over it on scroll. Text panel occupies the right 40% on desktop, full-width overlay on mobile. One large number ('4 hours') in Fraunces 800 at h2 scale in primary, followed by two prose lines about same-day preparation. The rest of the section is photo.",
+        "intent": "Builds trust through process without sounding like a process page — the amber glow of the gulab jamun does the emotional work, the stat makes the promise concrete"
+      },
+      {
+        "name": "A Single Voice",
+        "composition": "Dark surface panel, full-width, 120px vertical padding. One quote in Fraunces 400 italic at 28px centered, warm cream. Below it: name, city, and product referenced in Hanken Grotesk small at muted color. No rating stars. No card border. The 1px saffron rule above the quote is the only ornament.",
+        "intent": "Proof that lands like a personal recommendation from a friend, not a review widget — because there is only one voice and it has room to breathe"
+      },
+      {
+        "name": "Gift the Occasion",
+        "composition": "2-column layout: left column holds three stacked occasion labels ('Diwali', 'Shaadi', 'Eid') in Fraunces 800 oversized, each in a different weight; right column is image 4 (the display case) cropped to a tall rectangle. Below the labels: one paragraph about custom gift boxes and a text CTA.",
+        "intent": "Redirects gifters — the biggest purchase intent driver for this category — by making occasion the entry point, not the product name"
+      },
+      {
+        "name": "Common Questions",
+        "composition": "3 FAQ items in a single left-aligned column, each question in Fraunces 400 at 20px, answer in Hanken Grotesk body. No accordion animation — all answers visible. The section sits on surface color with generous padding, not the bg, so it feels like a lighter moment mid-page.",
+        "intent": "Answers the real hesitations (shelf life, gifting lead time, preservatives) before checkout friction can form — placed mid-page so it informs browsing, not just abandonment"
+      },
+      {
+        "name": "Imarti Closer",
+        "composition": "Full-viewport-height full-bleed image 3 (imarti on the bandhani tray). No overlay, no darkening filter. One line of type centered at 50% vertically in Fraunces 800 cream: the tagline. Below it, a single bracketed text CTA '[order now]'. The photo does all the work.",
+        "intent": "The site ends on a sensory hit, not a form — the visitor leaves with the image of the filigree thali and mustard silk burned into memory"
+      }
+    ],
+    "footerStyle": "Three columns on dark bg: brand wordmark left in Fraunces 400 small, nav links center in Hanken Grotesk small muted, WhatsApp order line right. One horizontal line rule in #3C2410 above the footer. No social icons.",
+    "cartStyle": "A full-screen takeover sliding in from the right at z-index top. The walnut bg fills the screen; left side shows line items with square product thumbnails; right side shows order total and a large primary CTA. The header reads 'your mithai' in Fraunces 400 at 24px — no 'Cart' or 'Shopping Bag' label. Dismisses with a thin ✕ top-right and a press-Escape fallback."
+  },
+  "imagery": "All four photos are used full-bleed or edge-to-edge with no white card framing — the walnut ground butts directly against the photo edge. Product shots are cropped square for the counter grid (tight on the food, cutting away peripheral surfaces). Image 1 is cropped to exclude empty jute above the tray so the hands and sweets fill the frame. Image 4's glass shelf edge is cropped out on mobile to keep focus on the mithai itself. No duotone, no filters — the natural amber warmth of the photos already matches the palette perfectly.",
+  "announcementBar": null,
+  "stats": [
+    {
+      "value": "Made by 6 am",
+      "label": "Every batch, every day"
+    },
+    {
+      "value": "Ships in 4 hrs",
+      "label": "Same-day delivery in city"
+    }
+  ],
+  "productDetails": [
+    {
+      "label": "Made fresh on",
+      "value": "Today's date, batch-stamped"
+    },
+    {
+      "label": "Shelf life",
+      "value": "3 days at room temp, 7 days refrigerated"
+    },
+    {
+      "label": "Weight per piece",
+      "value": "Approx. 35–40 g"
+    },
+    {
+      "label": "Contains",
+      "value": "Dairy, tree nuts (pista, badam) — no artificial colour"
+    }
+  ],
+  "sizeOptions": [
+    "250g",
+    "500g",
+    "1kg"
+  ],
+  "statusLines": [
+    "Placing the ladoo photo at full viewport width…",
+    "Burning saffron into two words per headline…",
+    "Setting the gulab jamun behind a scrolling text panel…",
+    "Dropping the single quote into its own dark clearing…",
+    "Locking the imarti and the bandhani silk as the final frame…"
+  ],
+  "testimonials": [
+    {
+      "quote": "The motichoor was still warm when the box arrived. My mother-in-law asked which halwai I had ordered from — she wouldn't believe it came from an app.",
+      "name": "Surbhi Dang",
+      "location": "Delhi",
+      "productName": "Motichoor Ladoo"
+    },
+    {
+      "quote": "I've eaten gulab jamun my whole life and these are legitimately different — the coconut dusting on the outside and the way the syrup hasn't made them soggy. Ordered twice in one week.",
+      "name": "Kaushal Nambiar",
+      "location": "Bengaluru",
+      "productName": "Gulab Jamun"
+    },
+    {
+      "quote": "Got the imarti for Eid. The silver thali presentation in the photo is exactly what arrived — it looked like something you'd serve at a dawat, not a delivery box.",
+      "name": "Farheen Qureshi",
+      "location": "Hyderabad",
+      "productName": "Imarti"
+    },
+    {
+      "quote": "Ordered the mithai platter for my team at the office. The almond cream layers disappeared in under ten minutes. Half my colleagues didn't know most of these existed.",
+      "name": "Tejpal Anand",
+      "location": "Mumbai",
+      "productName": "Mithai Platter"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long do the sweets stay fresh after delivery?",
+      "a": "Three days on the counter, seven days in the fridge. Bring them to room temperature for 15 minutes before serving — the texture is better that way."
+    },
+    {
+      "q": "Can I order gift boxes for a specific date, like a wedding or festival?",
+      "a": "Yes — choose your delivery date at checkout. For orders above 2 kg or custom occasion printing on the box, WhatsApp us at least 48 hours ahead."
+    },
+    {
+      "q": "Are there any preservatives or artificial colours used?",
+      "a": "None. The saffron orange in the ladoo and imarti is from natural colouring; no synthetic dye is used in any item. Full ingredient lists are printed inside every box."
+    }
+  ],
+  "copy": {
+    "voice": "Mithaas speaks like a trusted halwai's daughter who went to design school — she knows the recipes by heart but doesn't over-explain them. Short sentences. Sensory over sentimental. The brand never tells you how to feel; it just describes what's in the box clearly enough that you feel it yourself. No celebration-speak, no festival-hype, no 'happiness in every bite' — just honest, warm, specific.",
+    "vocabulary": [
+      "fresh",
+      "today's batch",
+      "silver thali",
+      "pistachio-topped",
+      "syrup-soaked",
+      "handrolled",
+      "daily",
+      "occasion",
+      "gifting",
+      "darbar",
+      "warm"
+    ],
+    "banned": [
+      "crafted with love",
+      "happiness in every bite",
+      "traditional recipes passed down",
+      "premium quality",
+      "elevate your celebrations",
+      "order now and feel the difference",
+      "made with the finest ingredients",
+      "a sweet gesture"
+    ],
+    "headlineExamples": [
+      "Today's ladoo lands in three hours",
+      "The imarti your guests will ask about",
+      "Gulab jamun that holds its shape through the box"
+    ],
+    "finalTagline": "Fresh from the kadhai. At your door by noon.",
+    "reviewerPersonas": [
+      {
+        "name": "Surbhi Dang",
+        "detail": "Delhi — buys mithai for her in-laws every month"
+      },
+      {
+        "name": "Kaushal Nambiar",
+        "detail": "Bengaluru — grew up in Kerala, newly obsessed with North Indian mithai"
+      },
+      {
+        "name": "Farheen Qureshi",
+        "detail": "Hyderabad — hosts a full dawat every Eid, very particular about presentation"
+      },
+      {
+        "name": "Tejpal Anand",
+        "detail": "Mumbai — corporate gifting, orders in bulk for office occasions"
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "p1",
+      "name": "Motichoor Ladoo",
+      "price": 199,
+      "description": "Fine-grain saffron spheres, each one rolled by hand and topped with crushed pistachio. Sold per piece; minimum order of 6.",
+      "image": "/product-1.jpg",
+      "tag": "Today's batch"
+    },
+    {
+      "id": "p2",
+      "name": "Gulab Jamun",
+      "price": 299,
+      "description": "Elongated and amber-dark, dusted in desiccated coconut and pistachio flakes. The syrup soaks through without turning the dough soft — that's the difficult part.",
+      "image": "/product-2.jpg",
+      "tag": null
+    },
+    {
+      "id": "p3",
+      "name": "Imarti",
+      "price": 399,
+      "description": "Coiled and crisp at the edge, syrup-heavy at the centre. A recipe that demands a hot kadhai and a steady hand — made fresh every morning, finished by 8 am.",
+      "image": "/product-3.jpg",
+      "tag": "Festival favourite"
+    },
+    {
+      "id": "p4",
+      "name": "Mithai Platter",
+      "price": 499,
+      "description": "The glass-case assortment: almond caramel cream bars, cocoa-cream slices, and orange and rose jelly squares, packed in a single gifting box with a handwritten occasion card.",
+      "image": "/product-4.jpg",
+      "tag": "Gift-ready"
+    }
+  ]
+}
